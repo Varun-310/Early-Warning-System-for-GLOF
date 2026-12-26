@@ -1,0 +1,273 @@
+{
+ "6h": {
+  "auroc": 0.9163,
+  "auprc": 0.7817,
+  "base_rate": 0.019,
+  "brier": 0.0066,
+  "reliability": [
+   {
+    "predicted": 0.0043,
+    "observed": 0.0037,
+    "n": 30132
+   },
+   {
+    "predicted": 0.1791,
+    "observed": 0.2689,
+    "n": 119
+   },
+   {
+    "predicted": 0.3091,
+    "observed": 0.2941,
+    "n": 51
+   },
+   {
+    "predicted": 0.4371,
+    "observed": 0.4821,
+    "n": 56
+   },
+   {
+    "predicted": 0.5616,
+    "observed": 0.6806,
+    "n": 72
+   },
+   {
+    "predicted": 0.6958,
+    "observed": 0.7541,
+    "n": 61
+   },
+   {
+    "predicted": 0.8198,
+    "observed": 0.871,
+    "n": 93
+   },
+   {
+    "predicted": 0.9423,
+    "observed": 0.9658,
+    "n": 234
+   }
+  ],
+  "calibration": [
+   1.0096909952888597,
+   -0.08713806292667771
+  ],
+  "trees": 185,
+  "top_features": [
+   "a_vibration__max_6h",
+   "c_pore_kpa__slope_6h",
+   "a_vibration__max_1h",
+   "c_rain_mm__max_6h",
+   "c_pore_kpa__jump",
+   "b_flow_m3s__slope_6h",
+   "b_turbidity_ntu__max_1h",
+   "c_level_m__max_6h"
+  ],
+  "alarm_threshold": 0.93
+ },
+ "24h": {
+  "auroc": 0.7753,
+  "auprc": 0.5108,
+  "base_rate": 0.0744,
+  "brier": 0.046,
+  "reliability": [
+   {
+    "predicted": 0.0363,
+    "observed": 0.0421,
+    "n": 28993
+   },
+   {
+    "predicted": 0.1651,
+    "observed": 0.1277,
+    "n": 509
+   },
+   {
+    "predicted": 0.3063,
+    "observed": 0.3431,
+    "n": 137
+   },
+   {
+    "predicted": 0.4411,
+    "observed": 0.5269,
+    "n": 93
+   },
+   {
+    "predicted": 0.5645,
+    "observed": 0.6957,
+    "n": 92
+   },
+   {
+    "predicted": 0.7007,
+    "observed": 0.7796,
+    "n": 186
+   },
+   {
+    "predicted": 0.8182,
+    "observed": 0.7967,
+    "n": 423
+   },
+   {
+    "predicted": 0.9331,
+    "observed": 0.9481,
+    "n": 385
+   }
+  ],
+  "calibration": [
+   1.000792222252335,
+   -0.2043226323655936
+  ],
+  "trees": 130,
+  "top_features": [
+   "c_pore_kpa__slope_6h",
+   "seep_index",
+   "c_pore_kpa__jump",
+   "c_rain_mm__now",
+   "c_rain_mm__mean_1h",
+   "b_turbidity_ntu__slope_6h",
+   "b_turbidity_ntu__jump",
+   "b_flow_m3s__slope_6h"
+  ]
+ },
+ "alarms": {
+  "by_scenario": {
+   "piping": {
+    "runs": 97,
+    "outbursts": 97,
+    "caught": 97,
+    "declared": 96,
+    "false_runs": 0,
+    "median_lead_h": 10.2,
+    "p10_lead_h": 4.3
+   },
+   "overtopping": {
+    "runs": 74,
+    "outbursts": 23,
+    "caught": 23,
+    "declared": 23,
+    "false_runs": 6,
+    "median_lead_h": 19.7,
+    "p10_lead_h": 15.2
+   },
+   "impulse_wave": {
+    "runs": 78,
+    "outbursts": 55,
+    "caught": 55,
+    "declared": 54,
+    "false_runs": 12,
+    "median_lead_h": 3.2,
+    "p10_lead_h": 1.5
+   },
+   "normal": {
+    "runs": 95,
+    "outbursts": 0,
+    "caught": 0,
+    "declared": 0,
+    "false_runs": 0,
+    "median_lead_h": null,
+    "p10_lead_h": null
+   },
+   "wet_spell": {
+    "runs": 59,
+    "outbursts": 0,
+    "caught": 0,
+    "declared": 0,
+    "false_runs": 0,
+    "median_lead_h": null,
+    "p10_lead_h": null
+   },
+   "wave_no_breach": {
+    "runs": 57,
+    "outbursts": 0,
+    "caught": 0,
+    "declared": 0,
+    "false_runs": 2,
+    "median_lead_h": null,
+    "p10_lead_h": null
+   },
+   "quake": {
+    "runs": 42,
+    "outbursts": 0,
+    "caught": 0,
+    "declared": 0,
+    "false_runs": 0,
+    "median_lead_h": null,
+    "p10_lead_h": null
+   },
+   "sensor_fault": {
+    "runs": 44,
+    "outbursts": 0,
+    "caught": 0,
+    "declared": 0,
+    "false_runs": 1,
+    "median_lead_h": null,
+    "p10_lead_h": null
+   },
+   "seepage_heals": {
+    "runs": 54,
+    "outbursts": 0,
+    "caught": 0,
+    "declared": 0,
+    "false_runs": 51,
+    "median_lead_h": null,
+    "p10_lead_h": null
+   }
+  },
+  "outbursts": 175,
+  "caught": 175,
+  "quiet_runs": 425,
+  "quiet_runs_with_false_alarm": 72,
+  "declared": 173,
+  "false_outburst_calls": 0,
+  "run_days": 11,
+  "fixed_threshold_rule": {
+   "caught": 81,
+   "false_alarm_runs": 97
+  }
+ },
+ "data": {
+  "kind": "simulated sensors, real ERA5 weather",
+  "train_years": "2012-2020",
+  "val_years": "2021-2022",
+  "test_years": "2023-2025",
+  "rows": [
+   75624,
+   26913,
+   30818
+  ],
+  "features": 125
+ },
+ "with_lift": {
+  "0.7": {
+   "caught": 175,
+   "outbursts": 175,
+   "quiet_runs_with_false_alarm": 93,
+   "quiet_runs": 425,
+   "declared": 173,
+   "false_outburst_calls": 0,
+   "median_lead_h": {
+    "piping": 12.0,
+    "overtopping": 21.8,
+    "impulse_wave": 3.2
+   }
+  },
+  "1.0": {
+   "caught": 175,
+   "outbursts": 175,
+   "quiet_runs_with_false_alarm": 105,
+   "quiet_runs": 425,
+   "declared": 173,
+   "false_outburst_calls": 0,
+   "median_lead_h": {
+    "piping": 12.2,
+    "overtopping": 22.8,
+    "impulse_wave": 3.2
+   }
+  }
+ },
+ "strict": {
+  "outbursts": 175,
+  "caught": 175,
+  "warning_started_after_trigger": 175,
+  "already_on": 0,
+  "rule_caught": 81,
+  "rule_started_after_trigger": 81
+ }
+}

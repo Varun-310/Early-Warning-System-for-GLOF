@@ -1,0 +1,12 @@
+{
+ "chips": {
+  "train": 77,
+  "val": 14,
+  "test": 25
+ },
+ "test_iou": 0.675,
+ "test_precision": 0.758,
+ "test_recall": 0.861,
+ "dark_threshold_iou": 0.284,
+ "trees": 130
+}

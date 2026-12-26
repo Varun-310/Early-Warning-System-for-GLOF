@@ -1,0 +1,42 @@
+{
+ "gepang-gath": {
+  "percentile": 99.3,
+  "lift": 2.041,
+  "recorded": false
+ },
+ "imja": {
+  "percentile": 99.5,
+  "lift": 2.13,
+  "recorded": false
+ },
+ "lower-barun": {
+  "percentile": 99.3,
+  "lift": 2.047,
+  "recorded": false
+ },
+ "shako-cho": {
+  "percentile": 99.3,
+  "lift": 2.004,
+  "recorded": false
+ },
+ "south-lhonak": {
+  "percentile": 97.6,
+  "lift": 1.491,
+  "recorded": true
+ },
+ "thorthormi": {
+  "percentile": 99.8,
+  "lift": 2.484,
+  "recorded": false
+ },
+ "thulagi": {
+  "percentile": 95.5,
+  "lift": 1.149,
+  "recorded": false
+ },
+ "tsho-rolpa": {
+  "percentile": 98.0,
+  "lift": 1.565,
+  "recorded": false
+ }
+}

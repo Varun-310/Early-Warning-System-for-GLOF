@@ -60,3 +60,12 @@ Backend/SAR/glof_cnn_model.h5
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Brim: downloaded data and training caches (rebuild with ml/)
+data/raw/
+data/cache/
+.old/
+
+Hardware/receiver/secrets.h
+Backend/data/normals.json.tmp
+.pytest_cache/
